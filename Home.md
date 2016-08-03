@@ -1,0 +1,1 @@
+[Obadiah](https://play.google.com/store/apps/details?id=net.zionsoft.obadiah) is a simple and easy-to-use Bible reader with offline reading, multi-versions support, and full text search.
