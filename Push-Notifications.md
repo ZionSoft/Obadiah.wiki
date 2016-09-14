@@ -8,7 +8,7 @@ curl -D - -X POST https://fcm.googleapis.com/fcm/send
              "title_loc_key": "text_new_translation",
              "body_loc_key": "text_new_translation_available",
              "body_loc_args": ["NewTranslationName"],
-             "icon": "ic_notifica,
+             "icon": "ic_notification",
              "click_action":"OPEN_TRANSLATION_MANAGEMENT_ACTIVITY"
            }
          }'
